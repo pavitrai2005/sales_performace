@@ -1,4 +1,6 @@
 
+
+
 # Superstore Sales Performance Dashboard
 
 ## Project Overview
@@ -26,4 +28,7 @@ This project analyzes Superstore sales data using Microsoft Power BI.
 Sample Superstore Sales Dataset.
 
 ## Objective
-To analyze sales performance and generate useful business insights through interactive visualizations.
+To analyze sales performance and generate useful business insights through interactive visualizations.  
+
+Author 
+Pavitra I 
